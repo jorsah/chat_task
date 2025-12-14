@@ -1,0 +1,42 @@
+
+[
+  {
+    "id": "1",
+    "name": "John Doe",
+    "messages": [
+      {
+        "id": "msg1_1",
+        "content": "Hey, how are you?",
+        "timestamp": "10:00 AM",
+        "messageType": "TEXT",
+        "isMyMessage": false
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "name": "Family Group",
+    "messages": [
+      {
+        "id": "msg2_1",
+        "content": "Don't forget to buy milk!",
+        "timestamp": "Yesterday",
+        "messageType": "TEXT",
+        "isMyMessage": false
+      }
+    ]
+  },
+  {
+    "id": "3",
+    "name": "Jane Smith",
+    "messages": [
+      {
+        "id": "msg3_1",
+        "content": "See you tomorrow.",
+        "timestamp": "1/1/24",
+        "messageType": "TEXT",
+        "isMyMessage": false
+      }
+    ]
+  }
+]
